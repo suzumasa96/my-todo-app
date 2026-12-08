@@ -17,6 +17,7 @@ export function CreateTaskForm({ onSubmit }: CreateTaskFormProps) {
         // input の値を取得
         const inputValue = inputRef.current.value.trim();
         if (!inputValue) {
+            inputRef.current.focus();
             return;
         }
 
@@ -25,6 +26,7 @@ export function CreateTaskForm({ onSubmit }: CreateTaskFormProps) {
 
         // 入力値をリセット
         inputRef.current.value = "";
+        inputRef.current.focus();
     };
 
     return (
