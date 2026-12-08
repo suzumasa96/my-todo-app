@@ -27,25 +27,18 @@ React + Vite で構築した Todo アプリケーションです。初期バー�
 
 ## 開発・ビルドコマンド
 
-\`\`\`bash
-
+```bash
 # 依存関係のインストール
-
 npm install
 
 # 開発サーバーの起動
-
 npm run dev
 
 # 型チェック
-
 npx tsc --noEmit
 
 # フォーマット確認（Prettier）
-
 npx prettier --check .
 
 # プロダクションビルド
-
 npm run build
-\`\`\`
